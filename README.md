@@ -13,6 +13,8 @@ Share web content to Telegram via the [official sharing URL](https://core.telegr
 
 All sharing opens `https://t.me/share/url?url=...&text=...` in a new tab, which hands off to Telegram for delivery.
 
+![Context menu showing Share to Telegram submenu with share options](screenshot-context-menu.png)
+
 ## Install
 
 1. Clone or download this repository.
