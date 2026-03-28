@@ -3,14 +3,14 @@
     "version": "1.0.0",
     "description": "Share web content to Telegram via the official sharing URL. Opens Telegram to let you pick a recipient — no bot token needed.",
     "action": {
-        "default_icon": "tg.png",
+        "default_icon": "icon128.png",
         "default_title": "Share this page to Telegram"
     },
     "background": {
         "service_worker": "background.js"
     },
     "icons": {
-        "128": "tg.png"
+        "128": "icon128.png"
     },
     "permissions": [
         "tabs",
